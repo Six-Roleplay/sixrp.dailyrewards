@@ -12,7 +12,7 @@ Daily Rewards is a simple system that allows you to claim a daily reward with st
 Drag and drop this resource into the `resources` folder and then add the following lines to your `gameplay.toml`
 ```toml
 [player-commands]
-allowed = ["daily", ...]
+allowed = ["daily"]
 
 [grants]
 "sixrp.dailyrewards" = ["commands.register", "store", "sessions.read", "economy.admin"]
