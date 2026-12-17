@@ -11,7 +11,7 @@ Daily Rewards is a simple system that allows you to claim a daily reward with st
 # Setup
 Drag and drop this resource into the `resources` folder and then add the following lines to your `gameplay.toml`
 ```toml
-[player-commands]
+[player_commands]
 allowed = ["daily"]
 
 [grants]
