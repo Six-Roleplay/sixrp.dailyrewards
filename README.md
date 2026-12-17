@@ -7,3 +7,13 @@ Preview(s):
 # What is Daily Rewards?
 Daily Rewards is a simple system that allows you to claim a daily reward with streaks built-in. Making it rewarding for players to come back.
 `/daily` to claim the daily reward.
+
+# Setup
+Drag and drop this resource into the `resources` folder and then add the following lines to your `gameplay.toml`
+```toml
+[player-commands]
+allowed = ["daily", ...]
+
+[grants]
+"sixrp.dailyrewards" = ["commands.register", "store", "sessions.read", "economy.admin"]
+```
