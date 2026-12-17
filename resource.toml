@@ -1,0 +1,8 @@
+[resource]
+id = "sixrp.dailyrewards"
+version = "1.0.0"
+name = "Daily rewards"
+description = "A daily cash reward with a streak bonus."
+scripts = ["main.lua"]
+config = "config.toml"
+permissions = ["commands.register", "store", "sessions.read", "economy.admin"]

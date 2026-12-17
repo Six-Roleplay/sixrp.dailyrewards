@@ -1,0 +1,5 @@
+# https://github.com/Six-Roleplay/sixrp.dailyrewards
+
+base_dollars = 500
+streak_bonus_dollars = 100
+max_streak_bonus_days = 6
